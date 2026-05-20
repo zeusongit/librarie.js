@@ -27,7 +27,7 @@
     "express": "^5.1.0",
     "react": "^16.14.0",
     "react-dom": "^16.14.0",
-    "react-tooltip": "^5.26.3",
+    "react-tooltip": "^6.0.4",
     "underscore": "^1.12.1"
   },
   "devDependencies": {
